@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Swarali Enterprises - Painting, waterproofing, renovation, and maintenance services in Nashik." />
+  <meta name="keywords" content="Swarali Enterprises, painting, waterproofing, renovation, maintenance, Nashik" />
+  <meta name="theme-color" content="#152235" />
+  <title>Swarali Enterprises | Services Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #101827;
+      --muted: #3f4a5a;
+      --border: #d0d7e2;
+      --bg: #f2f5fb;
+      --card: #ffffff;
+      --accent: #0c2e4a;
+      --accent-2: #f0b429;
+      --accent-3: #1f9d55;
+      --accent-4: #2f6fa3;
+      --max-width: 980px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Source Serif 4", Georgia, serif;
+      background: linear-gradient(180deg, #eef4ff 0%, #f8fbff 40%, #f2f5fb 100%);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max-width));
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(120deg, #0c2e4a 0%, #1c3e5a 55%, #2f6fa3 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      padding: 24px 0 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #ffffff;
+    }
+
+    .brand img {
+      width: 84px;
+      height: 84px;
+      padding: 6px;
+      border-radius: 12px;
+      border: none;
+      background: #ffffff;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      object-fit: contain;
+    }
+
+    .tagline {
+      margin-top: 6px;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1rem;
+    }
+
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    nav a {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .section {
+      padding: 36px 0;
+    }
+
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+
+    .lead {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 16px;
+      border-left: 6px solid var(--accent-2);
+      box-shadow: 0 12px 24px rgba(12, 46, 74, 0.08);
+    }
+
+    .two-col .card:nth-child(2n) {
+      border-left-color: var(--accent-3);
+    }
+
+    .two-col .card:nth-child(3n) {
+      border-left-color: var(--accent-4);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin: 8px 0 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 0 28px;
+      color: #e8edf5;
+      background: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo.jpeg" alt="Swarali Enterprises logo" />
+        <span>Swarali Enterprises</span>
+      </div>
+      <div class="tagline">Painting, waterproofing, renovation, and maintenance services in Nashik.</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p class="lead">Swarali Enterprises provides complete site work for residential, commercial, and industrial properties. We focus on clean execution, clear scope, and long-lasting finishes.</p>
+      <div class="two-col">
+        <div class="card">
+          <strong>What we handle</strong>
+          <ul>
+            <li>New construction finishing</li>
+            <li>Renovation and upgrades</li>
+            <li>Repair and maintenance work</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Work standards</strong>
+          <ul>
+            <li>Surface preparation and protection</li>
+            <li>Skilled application and neat finishing</li>
+            <li>Site cleanup and handover checks</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <p class="lead">All core business services are listed below in a clear order.</p>
+      <div class="two-col">
+        <div class="card">
+          <strong>Painting</strong>
+          <ul>
+            <li>Interior painting (homes, offices, shops)</li>
+            <li>Exterior painting (weather-resistant systems)</li>
+            <li>Texture and designer finishes</li>
+            <li>Putty, primer, and surface repair</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Waterproofing</strong>
+          <ul>
+            <li>Terrace and roof waterproofing</li>
+            <li>Bathroom and kitchen damp proofing</li>
+            <li>Basement and foundation treatment</li>
+            <li>Leak testing and repair sealing</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Renovation</strong>
+          <ul>
+            <li>Complete renovation planning</li>
+            <li>Wall repairs and rework</li>
+            <li>Upgrades for commercial spaces</li>
+            <li>Coordination with other trades</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Maintenance</strong>
+          <ul>
+            <li>Annual maintenance contracts</li>
+            <li>Touch-up and re-coat services</li>
+            <li>Water seepage checks</li>
+            <li>Preventive inspections</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <h2>Process</h2>
+      <div class="card">
+        <ol>
+          <li>Site visit and requirement discussion</li>
+          <li>Scope, material selection, and quotation</li>
+          <li>Surface preparation and protection</li>
+          <li>Execution with daily supervision</li>
+          <li>Final inspection and handover</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="coverage">
+      <h2>Coverage</h2>
+      <div class="card">
+        <p class="lead">We serve Nashik and nearby areas for residential, commercial, and industrial projects.</p>
+        <p>Primary area: Gangapur Road, Pipeline Road, and central Nashik zones.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Address: 104, Rachana's Insperia, Near Wisdom High School, Pipeline Road, Gangapur Road, Nashik - 422013</p>
+        <p>Phone: <a href="tel:7588515233">7588515233</a>, <a href="tel:9923900068">9923900068</a></p>
+        <p>Email: <a href="mailto:santosh143pb@gmail.com">santosh143pb@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>SWARALI ENTERPRISES - Nashik, Maharashtra</div>
+      <div>All rights reserved. 2026</div>
+    </div>
+  </footer>
+</body>
+</html>
